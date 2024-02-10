@@ -1,3 +1,3 @@
 Current Guides:
 
-[Plex, Plex Debrid & Zurg](https://github.com/slunat/Proxmox-Guides/blob/main/Plex,%20Plex-Debrid%20and%20Zurg)
+[Plex, Plex Debrid & Zurg](https://github.com/slunat/Proxmox-Guides/wiki/Plex,-Plex%E2%80%90Debrid-and-Zurg-Rclone_RD)
