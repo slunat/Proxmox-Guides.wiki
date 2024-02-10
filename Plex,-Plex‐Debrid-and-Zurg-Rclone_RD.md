@@ -1,0 +1,1 @@
+At this moment in time, the guide exists on [OneDrive here](https://1drv.ms/w/s!AgClp-uqx4t7g-Bs_X3jaxlQYq811Q). It will eventually be migrated over here, but for now you can access it there, and it will be live updated.
