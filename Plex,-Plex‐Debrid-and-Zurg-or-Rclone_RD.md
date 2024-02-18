@@ -1,1 +1,20 @@
-At this moment in time, the guide exists on [OneDrive here](https://1drv.ms/w/s!AgClp-uqx4t7g-Bs_X3jaxlQYq811Q). It will eventually be migrated over here, but for now you can access it there, and it will be live updated.
+# Installation
+At this moment in time, the installation guide exists on [OneDrive here](https://1drv.ms/w/s!AgClp-uqx4t7g-Bs_X3jaxlQYq811Q). It will eventually be migrated over here, but for now you can access it there, and it will be live updated.
+
+
+# Updating Zurg
+ The below instructions apply only if the above user guide has been followed and the same directory names have been used.
+
+1. Since we have configured Zurg to startup automatically, we first need to stop it. TO do this, open the crontab file by entering `crontab -e`. Add a `#` before the two bottom lines we added previously for the rclone and zurg script to temporarily disable them.
+2. Restart your container. This time Zurg and rclone will not have started up, since we disabled the scripts for them.
+3. Enter `cd zurgfiles` to enter the zurgfiles directory
+4. Enter `mv zurg zurg_old` to rename the existing zurg to zurg_old. If you would prefer to delete it, you can do so by entering `rm zurg`, but it would be better to temporarily rename it before deleting it until you have tested the updated version just in case you need to roll back. In which case, you would simply rename the file back to zurg and it will be back on the previous version.
+5. Enter `ls` to view the list of files and verify the file has been succesfully renamed
+6. Enter `cd` to return to the main directory
+7. Enter the wget command to grab the new release. For example, `wget https://github.com/debridmediamanager/zurg-testing/releases/download/v0.9.3-hotfix.10/zurg-v0.9.3-hotfix.10-linux-amd64.zip`
+8. Unzip the downloaded binary to the zurgfiles directory by entering `unzip zurg-v0.9.3-hotfix.10-linux-amd64.zip -d zurgfiles`
+9. If you wish to remove the zip, you cna do so by entering `rm zurg-v0.9.3-hotfix.10-linux-amd64.zip`
+10. At this point, you should have a new zurg file in your zurgfiles directory. YOu cna check this by entering `cd zurgfiles` and entering `ls` to view the files in the folder
+11. Next, you will want to reactivate your scripts. Open the crontab file by entering `crontab -e` and remove the `#` before the two bottom lines which you entered earlier
+12. Restart your server and Zurg should be up and running on the new version
+
