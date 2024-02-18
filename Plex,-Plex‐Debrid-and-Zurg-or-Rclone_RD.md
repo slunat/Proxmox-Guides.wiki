@@ -2,8 +2,9 @@
 At this moment in time, the installation guide exists on [OneDrive here](https://1drv.ms/w/s!AgClp-uqx4t7g-Bs_X3jaxlQYq811Q). It will eventually be migrated over here, but for now you can access it there, and it will be live updated.
 
 
-# Updating Zurg
- The below instructions apply only if the above user guide has been followed and the same directory names have been used.
+# Updating Components
+## Zurg
+The below instructions apply only if the above user guide has been followed and the same directory names have been used.
 
 1. Since we have configured Zurg to startup automatically, we first need to stop it. TO do this, open the crontab file by entering `crontab -e`. Add a `#` before the two bottom lines we added previously for the rclone and zurg script to temporarily disable them.
 2. Restart your container. This time Zurg and rclone will not have started up, since we disabled the scripts for them.
