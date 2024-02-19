@@ -4,10 +4,14 @@ Plex_Debrid can either be installed on its own container or on the Plex containe
 
 You will not require a powerful container for this as its only going to be executing a script. I would recommend setting up a minimum of the following.
 
-Unpriviliged Container
+Unprivileged Container
+
 Template: Debian 12 (Bookworm)
+
 CPU: 1 CPU
+
 Memory: 512MB
+
 Storage: 2GB
 
 
