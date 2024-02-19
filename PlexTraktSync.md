@@ -1,6 +1,6 @@
 # Installation
 
-You will not require a powerful container for this as its only going to e executing a script. I would recommend setting up a minimum of the following.
+You will not require a powerful container for this as its only going to be executing a script. I would recommend setting up a minimum of the following.
 
 Unpriviliged Container
 Template: Debian 12 (Bookworm)
