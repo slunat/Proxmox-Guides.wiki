@@ -16,7 +16,7 @@ At this moment in time, the installation guide exists on [OneDrive here](https:/
 ## Zurg
 The below instructions apply only if the above user guide has been followed and the same directory names have been used.
 
-1. Since we have configured Zurg to startup automatically, we first need to stop it. To do this, go to the screen session by entering `screen -r zurg`. Then press ctrl + a, the shift + k to kill the script. Press y to kill the screen session, which will also kill the script.
+1. Since we have configured Zurg to startup automatically, we first need to stop it. To do this, go to the screen session by entering `screen -r zurg`. Then press **ctrl + a**, then **shift + k** to kill the script. Press y to kill the screen session, which will also kill the script.
 3. Enter `cd zurgfiles` to enter the zurgfiles directory
 4. Enter `mv zurg zurg_old` to rename the existing zurg to zurg_old. If you would prefer to delete it, you can do so by entering `rm zurg`, but it would be better to temporarily rename it before deleting it until you have tested the updated version just in case you need to roll back. In which case, you would simply rename the file back to zurg and it will be back on the previous version.
 5. Enter `ls` to view the list of files and verify the file has been succesfully renamed
