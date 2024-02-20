@@ -27,3 +27,10 @@ The below instructions apply only if the above user guide has been followed and 
 10. At this point, you should have a new zurg file in your zurgfiles directory. YOu cna check this by entering `cd zurgfiles` and entering `ls` to view the files in the folder
 11. Restart your server and your should be up and running on the new version
 
+## Plex_Debrid
+
+1. Open the terminal enter `cd plex_debrid` to go to the plex_debrid directory.
+2. Run `git pull` to grab the latest files
+2. Run `pip install -r ./requirements.txt` to make sure all required dependencies are installed.
+3. Restart the container. You can verify you are on the correct version by running `plex_debrid --version` 
+
