@@ -1,11 +1,14 @@
 Welcome to the Proxmox-Guides wiki!
 
-# Current Guides:
+# Media Server LXC  Setup Guides
 
-## Media Server
+## [Plex, Plex Debrid & Zurg/Rclone_RD, The Complete Setup](https://github.com/slunat/Proxmox-Guides/wiki/Plex,-Plex%E2%80%90Debrid-and-Zurg-or-Rclone_RD)
 
-### [Plex, Plex Debrid & Zurg/Rclone_RD, The Complete Setup](https://github.com/slunat/Proxmox-Guides/wiki/Plex,-Plex%E2%80%90Debrid-and-Zurg-or-Rclone_RD)
+## [Plex_Debrid (Standalone)](https://github.com/slunat/Proxmox-Guides/wiki/Plex_Debrid-(Standalone))
 
-### [Plex_Debrid (Standalone)](https://github.com/slunat/Proxmox-Guides/wiki/Plex_Debrid-(Standalone))
+## [PlexTraktSync](https://github.com/slunat/Proxmox-Guides/wiki/PlexTraktSync)
 
-### [PlexTraktSync](https://github.com/slunat/Proxmox-Guides/wiki/PlexTraktSync)
+***
+
+# Proxmox Admin Guides
+
