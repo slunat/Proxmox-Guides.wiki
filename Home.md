@@ -2,6 +2,10 @@ Welcome to the Proxmox-Guides wiki!
 
 # Current Guides:
 
-## [Plex, Plex Debrid & Zurg or Rclone_RD](https://github.com/slunat/Proxmox-Guides/wiki/Plex,-Plex%E2%80%90Debrid-and-Zurg-or-Rclone_RD)
+## Media Server
 
-## [PlexTraktSync](https://github.com/slunat/Proxmox-Guides/wiki/PlexTraktSync)
+### [Plex, Plex Debrid & Zurg/Rclone_RD, The Complete Setup](https://github.com/slunat/Proxmox-Guides/wiki/Plex,-Plex%E2%80%90Debrid-and-Zurg-or-Rclone_RD)
+
+
+
+### [Plex_Debrid (Standalone)](https://github.com/slunat/Proxmox-Guides/wiki/Plex_Debrid-(Standalone))
