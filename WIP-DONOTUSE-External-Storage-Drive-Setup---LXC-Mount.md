@@ -12,7 +12,7 @@ Only use these instructions if your disk is either blank or is safe to be wiped.
 2. Head to the PVE > Disks section in Proxmox. Make note of the device path. For example, in my case the device path is `/dev/sdb`
 3. Select the disk and click on the "Wipe Disk" button. This will delete any data stored on the disk.
 4. Go to PVE > Shell and enter the command `mkfs.ext4 /dev/sdb`. Make sure the path you use is the same one you found in step 2. This will set up the drive as an ext4
-5. Enter the command `mount /dev/sdb /mnt/media` to create the mountpoint. This command in particualr will mount the `/dev/sdb` drive (make sure this is the same path for your drive you got in step 2) to the mountpoint `/mnt/media`. You can change the mountpoint name to something else. it doesn't need to be `media`.
+5. Enter the command `mount /dev/sdb /mnt/media` to create the mountpoint. This command in particualr will mount the `/dev/sdb` drive (make sure this is the same path for your drive you got in step 2) to the mountpoint `/mnt/media`. You can change the mountpoint name to something else. it doesn't need to be `media`. You can also unmount it again later if you need by entering `umount /mnt/media`
 
 ## Mounting to a Container
 
