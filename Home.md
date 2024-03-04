@@ -12,3 +12,4 @@ Welcome to the Proxmox-Guides wiki!
 
 # Proxmox Admin Guides
 
+## [Mounting External Storage to LXCs](https://github.com/slunat/Proxmox-Guides/wiki/Mounting-External-Storage-to-LXCs)
