@@ -11,6 +11,9 @@ A guide to installing and setting up the Plex_Debrid script on its own container
 ## [PlexTraktSync](https://github.com/slunat/Proxmox-Guides/wiki/PlexTraktSync)
 A guide to installing and setting up the PlexTraktSync script in a container.
 
+## [Threadfin](https://github.com/slunat/Proxmox-Guides/wiki/Threadfin)
+A guide to installing and setting up Threadfin in a container.
+
 ***
 
 # Proxmox Admin Guides
