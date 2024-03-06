@@ -15,7 +15,7 @@ Create an unprivileged container with the below specifications.
 2. Run `apt install screen` to install screen. We will use this to run Threadfin inside a virtual terminal.
 3. Open a browser and go to the [Threadfin Releases page](https://github.com/Threadfin/Threadfin/releases) to see the latest release. Right click on the release you require and copy link. In this example we will use v1.0.24-linux-amd64 which has the link https://github.com/Threadfin/Threadfin/releases/download/1.0.24/Threadfin_linux_amd64
 4. We will now pull the files for Threadfin. In the terminal, enter the command `wget https://github.com/Threadfin/Threadfin/releases/download/1.0.24/Threadfin_linux_amd64`. Make sure the url you use is the one you got in step 3.
-5. The threadfin file should now have been downlaoded to your root directory. We need to make it executable, so run the command `chmod u+x ./Threadfin_linux_amd64`
+5. The threadfin file should now have been downloaded to your root directory. We need to make it executable, so run the command `chmod u+x ./Threadfin_linux_amd64`
 6. If you do not yet know what the IP address is of your container, you can find out by running `ip address`. It is highly recommend to either configure a static IP address or set a DHCP reservation for this container so it maintains the same IP address all the time. If your IP changes, you will need to reconfigure your media server to point to the new IP address, so its best if the container keeps the same IP at all times to avoid the extra maintenance. I would recommend doing it at this stage before continuing further.
 
 ## First Run
