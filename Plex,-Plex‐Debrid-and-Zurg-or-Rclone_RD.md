@@ -10,7 +10,7 @@ At this moment in time, the installation guide exists on [OneDrive here](https:/
 2. Enter the command `nano /etc/apt/sources.list.d/plexmediaserver.list` to edit the plex repository.
 3. Find the bottom line of the file starting with `#deb` and remove the `#` to uncomment the line. This will allow the Plex repo to be used for updates. If you wish to disable this to prevent Plex from updating when running  `apt-update` commands, simply add the `#` back to the beginning of the line
 4. Press ctrl + x, they enter to save the changes to the file.
-5. To install a Plex update, first run `apt-get update`. If you run into an error here saying that it can't grab the Plex release due to tha lack of a publoc key, first verify curl is installed by running `curl --version`. If it is not installed, install it with `apt install curl`. Then run the command `curl https://downloads.plex.tv/plex-keys/PlexSign.key | apt-key add -`. Then re-run the `apt-get update` command.
+5. To install a Plex update, first run `apt-get update`. If you run into an error here saying that it can't grab the Plex release due to the lack of a public key, first verify curl is installed by running `curl --version`. If it is not installed, install it with `apt install curl`. Then run the command `curl https://downloads.plex.tv/plex-keys/PlexSign.key | apt-key add -`. Then re-run the `apt-get update` command.
 6. If you wish to install available updates for your system enter `apt-get upgrade`. If you wish to install only the Plex update, enter `apt install --only-upgrade plexmediaserver`.
 
 ## Zurg
