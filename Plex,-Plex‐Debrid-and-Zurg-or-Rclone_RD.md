@@ -21,10 +21,10 @@ The below instructions apply only if the above user guide has been followed and 
 4. Enter `mv zurg zurg_old` to rename the existing zurg to zurg_old. If you would prefer to delete it, you can do so by entering `rm zurg`, but it would be better to temporarily rename it before deleting it until you have tested the updated version just in case you need to roll back. In which case, you would simply rename the file back to zurg and it will be back on the previous version.
 5. Enter `ls` to view the list of files and verify the file has been succesfully renamed
 6. Enter `cd` to return to the main directory
-7. Enter the wget command to grab the new release. For example, `wget https://github.com/debridmediamanager/zurg-testing/releases/download/v0.9.3-hotfix.11/zurg-v0.9.3-hotfix.11-linux-amd64.zip`
-8. Unzip the downloaded binary to the zurgfiles directory by entering `unzip zurg-v0.9.3-hotfix.11-linux-amd64.zip -d zurgfiles`
-9. If you wish to remove the zip, you can do so by entering `rm zurg-v0.9.3-hotfix.11-linux-amd64.zip`
-10. At this point, you should have a new zurg file in your zurgfiles directory. YOu cna check this by entering `cd zurgfiles` and entering `ls` to view the files in the folder
+7. Enter the wget command to grab the new release. For example, `https://github.com/debridmediamanager/zurg-testing/releases/download/v0.9.3-final/zurg-v0.9.3-final-linux-amd64.zip`
+8. Unzip the downloaded binary to the zurgfiles directory by entering `zurg-v0.9.3-final-linux-amd64.zip -d zurgfiles`
+9. If you wish to remove the zip, you can do so by entering `rm zurg-v0.9.3-final-linux-amd64.zip`
+10. At this point, you should have a new zurg file in your zurgfiles directory. YOu can check this by entering `cd zurgfiles` and entering `ls` to view the files in the folder
 11. Restart your server and your should be up and running on the new version
 
 ## Plex_Debrid
