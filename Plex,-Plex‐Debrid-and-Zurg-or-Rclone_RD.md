@@ -4,7 +4,19 @@ Please note this entire guide is specifically created for a setup based on Debia
 At this moment in time, the installation guide exists on [OneDrive here](https://1drv.ms/w/s!AgClp-uqx4t7g-Bs_X3jaxlQYq811Q). It will eventually be migrated over here, but for now you can access it there, and it will be live updated.
 
 # Updating Components
-## Plex
+## Plex (Post v1.43)
+
+1. Load into your container.
+2. If you have previously been running and updating Plex on versions previous to 1.43, run the command 'rm /etc/apt/sources.list.d/plexmediaserver.list' to remove the old repository.
+3. Create the keyrings directory if it doesn't already exist ( from a previous install) 'mkdir -p /etc/apt/keyrings'
+4. Enter the following 'curl -fsSL https://downloads.plex.tv/plex-keys/PlexSign.v2.key | \ gpg --dearmor -o /etc/apt/keyrings/plexmediaserver.v2.gpg'
+5. Add the new repository 'echo "deb [signed-by=/etc/apt/keyrings/plexmediaserver.v2.gpg] https://repo.plex.tv/deb public main" > /etc/apt/sources.list.d/plex.list'
+6. Update the package list 'apt update'
+7. Check available versions for plex 'apt policy plexmediaserver'
+8. Update plex 'apt install plexmediaserver'
+
+
+## Plex (Pre v1.43)
 
 1. Load Into your Plex Container
 2. Enter the command `nano /etc/apt/sources.list.d/plexmediaserver.list` to edit the plex repository.
